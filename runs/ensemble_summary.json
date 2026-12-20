@@ -1,0 +1,399 @@
+{
+  "winner": "CalibConvexOpt",
+  "elapsed_sec": 61.0,
+  "hyperparams": {
+    "l2_cal": 2.0,
+    "l2_prior": 0.05,
+    "light_bayes_shrink": {
+      "Goods": 0.1,
+      "Transport": 0.08,
+      "Realty": 0.12,
+      "Services": 0.15
+    }
+  },
+  "full_val_calibration_params": {
+    "qwen25_7b": {
+      "a": 0.9137,
+      "b": 0.6368
+    },
+    "qwen25_3b": {
+      "a": 0.9054,
+      "b": 0.5808
+    },
+    "ruroberta_large": {
+      "a": 0.7022,
+      "b": -0.8154
+    },
+    "rubert_large": {
+      "a": 0.7664,
+      "b": -1.7824
+    },
+    "bge_m3": {
+      "a": 0.8632,
+      "b": -0.5543
+    },
+    "tfidf_v2": {
+      "a": 1.1337,
+      "b": 0.4487
+    }
+  },
+  "full_val_simplex_weights": {
+    "qwen25_7b": 0.45,
+    "qwen25_3b": 0.2226,
+    "ruroberta_large": 0.2295,
+    "rubert_large": 0.0304,
+    "bge_m3": 0.0674,
+    "tfidf_v2": 0.0001
+  },
+  "mean_nested_simplex_weights": {
+    "qwen25_7b": 0.4506,
+    "qwen25_3b": 0.223,
+    "ruroberta_large": 0.231,
+    "rubert_large": 0.0299,
+    "bge_m3": 0.0653,
+    "tfidf_v2": 0.0002
+  },
+  "individual_models_5x5_nested_cv": {
+    "qwen25_7b": {
+      "fixed045": 0.88262,
+      "nested5x5_raw_mean": 0.89998,
+      "nested5x5_raw_std": 0.00074,
+      "nested5x5_lightSh_mean": 0.90077,
+      "tuned": 0.90602,
+      "per_vert_nested": {
+        "Goods": 0.95603,
+        "Transport": 0.94792,
+        "Realty": 0.90944,
+        "Services": 0.78652
+      },
+      "per_vert_tuned": {
+        "Goods": 0.9586,
+        "Transport": 0.95067,
+        "Realty": 0.91483,
+        "Services": 0.8
+      }
+    },
+    "qwen25_3b": {
+      "fixed045": 0.88251,
+      "nested5x5_raw_mean": 0.88964,
+      "nested5x5_raw_std": 0.00087,
+      "nested5x5_lightSh_mean": 0.89115,
+      "tuned": 0.89837,
+      "per_vert_nested": {
+        "Goods": 0.94959,
+        "Transport": 0.94271,
+        "Realty": 0.88733,
+        "Services": 0.77895
+      },
+      "per_vert_tuned": {
+        "Goods": 0.95419,
+        "Transport": 0.9473,
+        "Realty": 0.90032,
+        "Services": 0.79167
+      }
+    },
+    "ruroberta_large": {
+      "fixed045": 0.88762,
+      "nested5x5_raw_mean": 0.88057,
+      "nested5x5_raw_std": 0.00194,
+      "nested5x5_lightSh_mean": 0.88206,
+      "tuned": 0.89419,
+      "per_vert_nested": {
+        "Goods": 0.92253,
+        "Transport": 0.92449,
+        "Realty": 0.89105,
+        "Services": 0.78424
+      },
+      "per_vert_tuned": {
+        "Goods": 0.93164,
+        "Transport": 0.92848,
+        "Realty": 0.90032,
+        "Services": 0.81633
+      }
+    },
+    "rubert_large": {
+      "fixed045": 0.86908,
+      "nested5x5_raw_mean": 0.85669,
+      "nested5x5_raw_std": 0.00203,
+      "nested5x5_lightSh_mean": 0.85794,
+      "tuned": 0.87473,
+      "per_vert_nested": {
+        "Goods": 0.93002,
+        "Transport": 0.9175,
+        "Realty": 0.86952,
+        "Services": 0.70972
+      },
+      "per_vert_tuned": {
+        "Goods": 0.93292,
+        "Transport": 0.92359,
+        "Realty": 0.88685,
+        "Services": 0.75556
+      }
+    },
+    "bge_m3": {
+      "fixed045": 0.85974,
+      "nested5x5_raw_mean": 0.85672,
+      "nested5x5_raw_std": 0.0022,
+      "nested5x5_lightSh_mean": 0.85799,
+      "tuned": 0.87027,
+      "per_vert_nested": {
+        "Goods": 0.93291,
+        "Transport": 0.91176,
+        "Realty": 0.86356,
+        "Services": 0.71866
+      },
+      "per_vert_tuned": {
+        "Goods": 0.93671,
+        "Transport": 0.91812,
+        "Realty": 0.87898,
+        "Services": 0.74725
+      }
+    },
+    "tfidf_v2": {
+      "fixed045": 0.80426,
+      "nested5x5_raw_mean": 0.79753,
+      "nested5x5_raw_std": 0.0027,
+      "nested5x5_lightSh_mean": 0.7988,
+      "tuned": 0.8102,
+      "per_vert_nested": {
+        "Goods": 0.90592,
+        "Transport": 0.90715,
+        "Realty": 0.81896,
+        "Services": 0.55811
+      },
+      "per_vert_tuned": {
+        "Goods": 0.91346,
+        "Transport": 0.91068,
+        "Realty": 0.82692,
+        "Services": 0.58974
+      }
+    }
+  },
+  "ensemble_5x5_nested_cv": {
+    "RawSmartLin": {
+      "fixed045_mean": 0.90005,
+      "nested5x5_lightSh_mean": 0.91143,
+      "nested5x5_lightSh_std": 0.00084,
+      "nested5x5_raw_mean": 0.91152,
+      "nested5x5_raw_std": 0.00266,
+      "per_vert_lightSh": {
+        "Goods": 0.95738,
+        "Transport": 0.9459,
+        "Realty": 0.90911,
+        "Services": 0.83333
+      },
+      "per_vert_raw": {
+        "Goods": 0.95707,
+        "Transport": 0.94678,
+        "Realty": 0.90921,
+        "Services": 0.83299
+      }
+    },
+    "CalibSmartLin": {
+      "fixed045_mean": 0.90168,
+      "nested5x5_lightSh_mean": 0.91778,
+      "nested5x5_lightSh_std": 0.00142,
+      "nested5x5_raw_mean": 0.91933,
+      "nested5x5_raw_std": 0.00374,
+      "per_vert_lightSh": {
+        "Goods": 0.96508,
+        "Transport": 0.95147,
+        "Realty": 0.91162,
+        "Services": 0.84296
+      },
+      "per_vert_raw": {
+        "Goods": 0.96447,
+        "Transport": 0.95106,
+        "Realty": 0.91162,
+        "Services": 0.85017
+      }
+    },
+    "CalibConvexOpt": {
+      "fixed045_mean": 0.9025,
+      "nested5x5_lightSh_mean": 0.92195,
+      "nested5x5_lightSh_std": 0.0026,
+      "nested5x5_raw_mean": 0.92311,
+      "nested5x5_raw_std": 0.00206,
+      "per_vert_lightSh": {
+        "Goods": 0.95677,
+        "Transport": 0.94671,
+        "Realty": 0.92063,
+        "Services": 0.86369
+      },
+      "per_vert_raw": {
+        "Goods": 0.95677,
+        "Transport": 0.94697,
+        "Realty": 0.92005,
+        "Services": 0.86864
+      }
+    }
+  },
+  "rep0_nested_oof_breakdown": {
+    "lightSh_macro_f1": 0.9241,
+    "lightSh_per_vert": {
+      "Goods": 0.95433,
+      "Realty": 0.92063,
+      "Services": 0.875,
+      "Transport": 0.94644
+    },
+    "lightSh_stats": {
+      "Goods": {
+        "P": 320,
+        "T": 315,
+        "C": 303,
+        "FP": 9,
+        "FN": 4,
+        "WRONG": 8
+      },
+      "Realty": {
+        "P": 158,
+        "T": 157,
+        "C": 145,
+        "FP": 5,
+        "FN": 4,
+        "WRONG": 8
+      },
+      "Services": {
+        "P": 49,
+        "T": 47,
+        "C": 42,
+        "FP": 7,
+        "FN": 5,
+        "WRONG": 0
+      },
+      "Transport": {
+        "P": 730,
+        "T": 745,
+        "C": 698,
+        "FP": 16,
+        "FN": 31,
+        "WRONG": 16
+      }
+    },
+    "raw_macro_f1": 0.92251,
+    "raw_per_vert": {
+      "Goods": 0.95433,
+      "Realty": 0.92063,
+      "Services": 0.86869,
+      "Transport": 0.94637
+    },
+    "raw_stats": {
+      "Goods": {
+        "P": 320,
+        "T": 315,
+        "C": 303,
+        "FP": 9,
+        "FN": 4,
+        "WRONG": 8
+      },
+      "Realty": {
+        "P": 158,
+        "T": 157,
+        "C": 145,
+        "FP": 5,
+        "FN": 4,
+        "WRONG": 8
+      },
+      "Services": {
+        "P": 52,
+        "T": 47,
+        "C": 43,
+        "FP": 8,
+        "FN": 3,
+        "WRONG": 1
+      },
+      "Transport": {
+        "P": 728,
+        "T": 745,
+        "C": 697,
+        "FP": 16,
+        "FN": 33,
+        "WRONG": 15
+      }
+    }
+  },
+  "bootstrap_1000x_ci95": {
+    "winner": {
+      "mean": 0.92343,
+      "ci95": [
+        0.90007,
+        0.94417
+      ]
+    },
+    "vs_refs": {
+      "qwen25_7b": {
+        "ref_mean": 0.90007,
+        "ref_ci95": [
+          0.87038,
+          0.92569
+        ],
+        "delta_mean": 0.02336,
+        "delta_ci95": [
+          0.00507,
+          0.04487
+        ],
+        "p_win": 0.996
+      },
+      "qwen25_3b": {
+        "ref_mean": 0.88903,
+        "ref_ci95": [
+          0.86251,
+          0.91424
+        ],
+        "delta_mean": 0.0344,
+        "delta_ci95": [
+          0.01227,
+          0.05967
+        ],
+        "p_win": 1.0
+      },
+      "ruroberta_large": {
+        "ref_mean": 0.87707,
+        "ref_ci95": [
+          0.84731,
+          0.90358
+        ],
+        "delta_mean": 0.04636,
+        "delta_ci95": [
+          0.02959,
+          0.06589
+        ],
+        "p_win": 1.0
+      },
+      "tfidf_v2": {
+        "ref_mean": 0.79213,
+        "ref_ci95": [
+          0.74978,
+          0.8314
+        ],
+        "delta_mean": 0.1313,
+        "delta_ci95": [
+          0.09453,
+          0.16942
+        ],
+        "p_win": 1.0
+      }
+    }
+  },
+  "final_thresholds": {
+    "Goods": 0.4755,
+    "Transport": 0.6155,
+    "Realty": 0.3371,
+    "Services": 0.2127
+  },
+  "n_test_rows": 3349,
+  "n_test_prices": 1201,
+  "test_pos_rate_by_vertical": {
+    "Goods": 0.3447,
+    "Transport": 0.51,
+    "Realty": 0.2862,
+    "Services": 0.1054
+  },
+  "val_pos_rate_by_vertical": {
+    "Goods": 0.3469,
+    "Transport": 0.5199,
+    "Realty": 0.2285,
+    "Services": 0.0793
+  },
+  "n_clean_fix": 0
+}

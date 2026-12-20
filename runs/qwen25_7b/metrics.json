@@ -1,0 +1,58 @@
+{
+  "tag": "qwen25_7b",
+  "model_name": "Qwen/Qwen2.5-7B-Instruct",
+  "mode": "holdout",
+  "gpu": "NVIDIA RTX A5000",
+  "use_4bit": false,
+  "args": {
+    "model_name": "Qwen/Qwen2.5-7B-Instruct",
+    "tag": "qwen25_7b",
+    "data_dir": "data",
+    "out_dir": "runs/qwen25_7b",
+    "mode": "holdout",
+    "fold": 0,
+    "max_seq_len": 768,
+    "max_chars": 2200,
+    "epochs": 1,
+    "batch_size": 4,
+    "grad_accum": 8,
+    "gen_bs": 24,
+    "score_bs": 16,
+    "lr": 0.00015,
+    "lora_r": 32,
+    "lora_alpha": 64,
+    "lora_dropout": 0.05,
+    "services_weight": 1.35,
+    "realty_weight": 1.15,
+    "load_in_4bit": false,
+    "no_4bit": true,
+    "val_extra_cands": "runs/encoder_candidates_val.json.gz",
+    "test_extra_cands": "runs/encoder_candidates_test.json.gz",
+    "log_every": 200,
+    "seed": 42
+  },
+  "best": {
+    "epoch": 1,
+    "val_greedy_f1": 0.85319,
+    "val_fixed045_f1": 0.88262,
+    "val_tuned_f1": 0.90602,
+    "per_vertical_greedy": {
+      "Goods": 0.95008,
+      "Realty": 0.88294,
+      "Services": 0.64789,
+      "Transport": 0.93187
+    },
+    "per_vertical_tuned": {
+      "Goods": 0.9586,
+      "Transport": 0.95067,
+      "Realty": 0.91483,
+      "Services": 0.8
+    },
+    "thresholds": {
+      "Goods": 0.445,
+      "Transport": 0.245,
+      "Realty": 0.1925,
+      "Services": 0.1675
+    }
+  }
+}

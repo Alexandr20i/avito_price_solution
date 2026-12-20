@@ -1,0 +1,13 @@
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+
+# Optional GPU training dependencies:
+# torch>=2.2
+# transformers>=4.46
+# peft>=0.13
+# accelerate>=0.34
+# safetensors>=0.4
+# sentencepiece>=0.2
+# protobuf>=4.25

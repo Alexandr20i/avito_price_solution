@@ -1,0 +1,71 @@
+{
+  "tag": "bge_m3",
+  "model_name": "BAAI/bge-m3",
+  "mode": "holdout",
+  "gpu": "NVIDIA RTX A5000",
+  "args": {
+    "model_name": "BAAI/bge-m3",
+    "tag": "bge_m3",
+    "mode": "holdout",
+    "folds": "0,1,2,3,4",
+    "data_dir": "data",
+    "out_dir": "runs/bge_m3",
+    "max_len": 1024,
+    "stride": 256,
+    "max_span_len": 16,
+    "proj_dim": 256,
+    "dropout": 0.2,
+    "epochs": 4,
+    "batch_size": 8,
+    "eval_batch_size": 16,
+    "grad_accum": 4,
+    "lr": 1.5e-05,
+    "head_lr_mult": 5.0,
+    "llrd": 0.95,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "services_weight": 1.35,
+    "realty_weight": 1.15,
+    "aux_hp_weight": 0.25,
+    "aux_bio_weight": 0.2,
+    "ema_decay": 0.998,
+    "grad_ckpt": true,
+    "seed": 42
+  },
+  "holdout": {
+    "epoch": 2,
+    "kind": "raw",
+    "val_macro_f1_fixed045": 0.85974,
+    "val_macro_f1_tuned": 0.87027,
+    "per_vertical_tuned": {
+      "Goods": 0.93671,
+      "Transport": 0.91812,
+      "Realty": 0.87898,
+      "Services": 0.74725
+    },
+    "thresholds": {
+      "Goods": 0.4675,
+      "Transport": 0.56,
+      "Realty": 0.5,
+      "Services": 0.2425
+    },
+    "selection_score": 0.865,
+    "elapsed_sec": 1790.3,
+    "train_stats": {
+      "n_dialogs": 19863,
+      "n_windows": 19900,
+      "n_pos_dialogs": 6775,
+      "buyer_found_rate": 0.9969,
+      "exact_tok_aligned_rate": 0.9844,
+      "total_tok_aligned_rate": 0.9934
+    },
+    "val_stats": {
+      "n_dialogs": 3621,
+      "n_windows": 3630,
+      "n_pos_dialogs": 1264,
+      "buyer_found_rate": 0.9945,
+      "exact_tok_aligned_rate": 0.9818,
+      "total_tok_aligned_rate": 0.9889
+    }
+  }
+}
